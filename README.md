@@ -15,7 +15,7 @@ and every finding stays bound to the assets and HTTP traffic that prove it.
 [Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)
 
  
- [![Check Our Website][](https://jprojectplatform.com/)
+ [![Check Our Website](https://jprojectplatform.com/)
 
 </div>
 
